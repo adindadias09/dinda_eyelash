@@ -1,0 +1,38 @@
+name: dinda_eyelash
+description: "Aplikasi booking layanan eyelash extension Dinda Eyelash, Jambi."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: any
+  firebase_core: any
+  firebase_auth: any
+  http: any
+  provider: any
+  sqflite: any
+  path: any
+  intl: any
+  url_launcher: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+  flutter_launcher_icons: any
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#E76D80"
+  adaptive_icon_foreground: "assets/icon/icon_fg.png"
