@@ -1,0 +1,94 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "name": "Classic",
+      "category": "Pemasangan Eyelash",
+      "tagline": "Natural",
+      "description": "Satu helai ekstensi untuk satu bulu mata asli. Ringan, rapi, dan paling natural untuk sehari-hari.",
+      "price": 50000,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEir49VGM_5j0kxGF5YgrJFuUJKedZgPdTIBTj-SzEMgkvLURYBx5Fkctjpnl0mI0V6lh0tZClxE3XI1HQxW_l9H34vELxzOnSVa2KoCsuUNVhW3GQCtS95EkKpy21Am4qKhgAp9JgS_D2W3-qUyTAJjm6of6xeQDUP-RqRibYaPqLQ86HFVAhbs1_3CX5s/s640/classic%20lash.jpeg"
+    },
+    {
+      "id": 2,
+      "name": "Cat Eye",
+      "category": "Pemasangan Eyelash",
+      "tagline": "Tajam & Elegan",
+      "description": "Bagian ujung luar mata dibuat lebih panjang sehingga mata terlihat tajam, terangkat, dan berkarakter.",
+      "price": 55000,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBUBowhzgIf0O9vL4-4b2NJmBfvBx7voGTHimBpAaHC1l6Igw2ggLqUcsYfMu45oKwJrN3iW4S1k5EQSiPm8eeJPP_gddno2L8QycALbY1plbEcMqRTVRZssDsP0McoXFhPbTYVMZzKhDVl6jk-JNyvfQPDqpb97H0Xp0gt-0QIEnJgOHWUafbKV6wd6U/s640/cat%20eye%20lash.jpeg"
+    },
+    {
+      "id": 3,
+      "name": "Doll",
+      "category": "Pemasangan Eyelash",
+      "tagline": "Mata Boneka",
+      "description": "Helai terpanjang berada di tengah mata agar mata tampak bulat, besar, dan seperti boneka.",
+      "price": 55000,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6-1N-_IaxkBX5Lll-MqsF69LijqBT1q2cJwZ1h1QsFly4fp1J2YV7CR4GrPGcRunRNLf7X0cYcctAYCs5D3T-q4ENxLeU8UG4K2fFtX_cXSAKmcp4-81v2RGjw-sh9iODsE2AzPfnSCjYErYq8PL8vNsuJWK0HKrxVCH2GON7Gux1Rg3m8Si29skFbLE/s640/doll%20eye%20lash.jpeg"
+    },
+    {
+      "id": 4,
+      "name": "Hybrid",
+      "category": "Pemasangan Eyelash",
+      "tagline": "Populer",
+      "description": "Perpaduan teknik classic dan volume. Lebih berisi dari classic tetapi tetap lembut dan natural.",
+      "price": 60000,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFrFAwAZdZl0Fbm8jCa2muQ8GRFzzz2KKU02cHWQHmyEQAbNfXXEP6lNnJQ1Zif1Du5o8rEzCsAiHHvTr6duGgndkBfUl4lEfDnJY4fY07cxKP0_aW6UtJoxwbt5PEoeeKCoQ3nsp-jALlJSlaOVc5r6qdw7K4Uy0FVCzT7z4qd0_MT2Kwf4a0M513FDk/s640/hybrid%20lash%201.jpeg"
+    },
+    {
+      "id": 5,
+      "name": "Mega Volume",
+      "category": "Pemasangan Eyelash",
+      "tagline": "Extra Tebal",
+      "description": "Banyak helai sangat tipis per bulu mata asli untuk tampilan paling tebal, hitam, dan dramatis.",
+      "price": 60000,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9jmEOQsJLuqAQz8HP4r8pK4jYd2NjhQuU3uY8UuiCmfEhh9tBWGCTpKho-4UCZ7EWDdF5S14-n3ZH2xpv7N3Inp1UKG7WRMwymDOqrZWR1Si-V8cfkszXsdOtewx5Pj_SIx_adCnMOR1Tqym9UFugLfP1niOJR3_1P9fI22yWnmzuVnSWL7p3WDuPRBk/s640/mega%20volume.jpeg"
+    },
+    {
+      "id": 6,
+      "name": "Volume",
+      "category": "Pemasangan Eyelash",
+      "tagline": "Glam",
+      "description": "Beberapa helai tipis per bulu mata asli, hasilnya tebal, penuh, dan mewah.",
+      "price": 60000,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOymGQYIFdPcJZRf26VdGTulb6yX13b40Vm39mZKWSZUSst7cCgZAKUE-J9vUygAVFJKx6eABk1HsRIXHcHKb21npRPeTFDCIFcKHGPNFnIMsyspuAUhQDATu-C6AvQ7DYJjzWzYjYfySbX7MSdRcAHffkpd4w8Lk2_W9wp4vq3gHSnsRQZs00uHwFG98/s640/volume%20lash.jpeg"
+    },
+    {
+      "id": 7,
+      "name": "Anime",
+      "category": "Pemasangan Eyelash",
+      "tagline": "Manga Look",
+      "description": "Helai runcing bertekstur seperti spike pada karakter anime. Mata tampak besar, ekspresif, dan imut.",
+      "price": 70000,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGmHYzEohJTxns6Y8GdkDHuxvN1IEx0lkHbnCmKEIV_I-JNxSiKMLxQUBhRQcgHhyN2_TA1rPQEeW4Ef7DnVqBO8J5E8ZqALAx5dQYBfRhQFv0X4CrsOyTmHrzSoNgyJTN3YoYvbEGPKQz69kcfSMEYPRKORJlm6FU1Qq5NQnLaurmOgtSHx7ePCHlaKs/s640/anime%20lash.jpeg"
+    },
+    {
+      "id": 8,
+      "name": "Wispy",
+      "category": "Pemasangan Eyelash",
+      "tagline": "Fluffy",
+      "description": "Helai dengan panjang berbeda-beda sehingga terlihat berlapis, ringan, dan bertekstur halus.",
+      "price": 70000,
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVycXwcXq8Vi3fUoAodnPzf3zqH4G0MHIS6wTDOY2Pf9jlxbf7c8OXePOVU3RP7T2DrNOxHiSqh44ziqH6q5HiTrAnlKkt6gqQxQR903g7esMyxNmjZiQPRQ871W5iw-4lu-AhC-MDfRA8WudImIioEG1-uqIEaOR4WFYhLoh36MqmQT5sCJuPVrk308o/s640/whispy%20lash.jpeg"
+    },
+    {
+      "id": 9,
+      "name": "Refill",
+      "category": "Perawatan Lainnya",
+      "tagline": "Perawatan",
+      "description": "Isi ulang eyelash extension agar tampilan tetap rapi dan penuh. Konfirmasi syarat refill via WhatsApp.",
+      "price": 50000,
+      "image_url": null
+    },
+    {
+      "id": 10,
+      "name": "Eyelash Removal",
+      "category": "Perawatan Lainnya",
+      "tagline": "Perawatan",
+      "description": "Pelepasan eyelash extension secara aman dan nyaman di studio.",
+      "price": 30000,
+      "image_url": null
+    }
+  ]
+}
