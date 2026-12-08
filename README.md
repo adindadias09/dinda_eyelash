@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Nama** | _(isi nama lengkap)_ |
-| **NIM** | _(isi NIM)_ |
-| **Kelas** | SI 5C — Pemrograman Mobile (SIF65005) |
+| **Nama** | _Adinda Dias Salsabila_ |
+| **NIM** | _701240088_ |
+| **Kelas** | 5C Sistem Informasi — Pemrograman Mobile (SIF65005) |
 | **Model aplikasi** | 3 — Layanan Jasa Harian (On-Demand) |
 | **Objek studi kasus** | Dinda Eyelash, Jl. H. Ibrahim, Kota Jambi |
 | **Package** | `id.ac.uinjambi.si5c.dinda_eyelash` |
